@@ -7,6 +7,7 @@ d(i,j)=|xi-xj|+|yi-yj|
 
 ### DWA算法
 ![image](https://user-images.githubusercontent.com/62973274/172518811-0d05b8c7-aa0d-4550-b5a1-6664e70aa4f9.png)
+
 动态窗口方法(Dynamic window Approach，DWA)是一种常用的避障规划方法。
 
 DWA是一种选择速度的方法。DWA结合了机器人的动力学特性，通过在速度空间 [公式] 中采样多组速度，并对该速度空间进行缩减，模拟机器人在这些速度下一小段时间间隔内的运动轨迹，要求：
